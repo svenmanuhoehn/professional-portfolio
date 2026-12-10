@@ -71,3 +71,24 @@ footer p { margin: .3rem 0 0; }
 .blog-adjacent { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; border-block-start: 1px solid var(--line); padding-block-start: 1rem; }
 .blog-adjacent p { flex: 1 1 15rem; }
 .article-content figcaption { color: var(--muted); font-size: .875rem; }
+
+.hero-with-portrait {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(12rem, 26vw, 18rem);
+  align-items: center;
+  gap: clamp(1.75rem, 5vw, 4.5rem);
+  max-width: none;
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+}
+.hero-with-portrait h1 { font-size: clamp(2.5rem, 6vw, 4.75rem); }
+.hero-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #536478;
+  border-radius: .75rem;
+}
+@media (max-width: 46rem) {
+  .hero-with-portrait { grid-template-columns: 1fr; }
+  .hero-portrait { width: min(100%, 12rem); }
+}
