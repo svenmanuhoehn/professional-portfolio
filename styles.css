@@ -66,3 +66,8 @@ footer p { margin: .3rem 0 0; }
 .article-content blockquote { margin-inline: 0; padding-inline-start: 1rem; border-inline-start: .2rem solid var(--line); }
 .translation-note { border-inline-start: .2rem solid #278b74; padding-inline-start: 1rem; color: var(--muted); }
 .article-back { margin-top: 2rem; }
+
+.blog-grid h2 { font-size: 1.23rem; letter-spacing: normal; }
+.blog-adjacent { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; border-block-start: 1px solid var(--line); padding-block-start: 1rem; }
+.blog-adjacent p { flex: 1 1 15rem; }
+.article-content figcaption { color: var(--muted); font-size: .875rem; }
