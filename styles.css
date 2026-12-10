@@ -56,8 +56,22 @@ footer p { margin: .3rem 0 0; }
 .page-heading .label { color: var(--mint); }
 .page-heading h1 { font-size: clamp(2.4rem, 5vw, 4.25rem); max-width: 22ch; }
 .page-heading > :last-child { margin-bottom: 0; }
-.article-heading h1 { overflow-wrap: anywhere; }
+.article-heading { padding-block: clamp(1.75rem, 3.5vw, 2.75rem); }
+.article-heading .label { margin-bottom: .65rem; }
+.article-heading h1 {
+  font-size: clamp(1.9rem, 4vw, 3.25rem);
+  max-width: 28ch;
+  overflow-wrap: anywhere;
+}
 .article-card { min-width: 0; }
+body:has(.archive-grid) > header { background: #19333a; }
+.archive-grid .article-card,
+#articles .article-card { border-top: 3px solid #6b9b8e; }
+.archive-grid .card-image,
+#articles .card-image {
+  object-fit: contain;
+  background: #f0f5f4;
+}
 .card-image { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: .35rem; margin-bottom: 1rem; }
 .article-content { max-width: 72ch; margin-inline: auto; overflow-wrap: anywhere; }
 .article-content img { display: block; max-width: 100%; height: auto; max-height: 34rem; object-fit: contain; margin: 1rem auto 1.5rem; border-radius: .4rem; }
@@ -68,6 +82,9 @@ footer p { margin: .3rem 0 0; }
 .article-back { margin-top: 2rem; }
 
 .blog-grid h2 { font-size: 1.23rem; letter-spacing: normal; }
+@media (min-width: 60rem) {
+  .blog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .blog-adjacent { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; border-block-start: 1px solid var(--line); padding-block-start: 1rem; }
 .blog-adjacent p { flex: 1 1 15rem; }
 .article-content figcaption { color: var(--muted); font-size: .875rem; }
@@ -92,3 +109,17 @@ footer p { margin: .3rem 0 0; }
   .hero-with-portrait { grid-template-columns: 1fr; }
   .hero-portrait { width: min(100%, 12rem); }
 }
+
+.case-study-panel {
+  background: #fff;
+  border: 1px solid #d5e0e9;
+  border-inline-start: .25rem solid #218675;
+  border-radius: .75rem;
+  padding: clamp(1.25rem, 3.5vw, 2.5rem);
+}
+.case-study-panel > p { max-width: 72ch; }
+.case-study-panel h2 { margin-bottom: .35rem; }
+.case-outcome { color: #155e53; font-weight: 750; }
+.case-details { margin-top: 1.5rem; gap: 1rem 1.5rem; }
+.case-details > div { min-width: 0; border-top: 1px solid #d5e0e9; padding-top: 1rem; }
+.case-details p { margin-bottom: 0; }
