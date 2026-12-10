@@ -92,3 +92,17 @@ footer p { margin: .3rem 0 0; }
   .hero-with-portrait { grid-template-columns: 1fr; }
   .hero-portrait { width: min(100%, 12rem); }
 }
+
+.case-study-panel {
+  background: #fff;
+  border: 1px solid #d5e0e9;
+  border-inline-start: .25rem solid #218675;
+  border-radius: .75rem;
+  padding: clamp(1.25rem, 3.5vw, 2.5rem);
+}
+.case-study-panel > p { max-width: 72ch; }
+.case-study-panel h2 { margin-bottom: .35rem; }
+.case-outcome { color: #155e53; font-weight: 750; }
+.case-details { margin-top: 1.5rem; gap: 1rem 1.5rem; }
+.case-details > div { min-width: 0; border-top: 1px solid #d5e0e9; padding-top: 1rem; }
+.case-details p { margin-bottom: 0; }
